@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>The Bins</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="icons/32.png"><link rel="stylesheet" href="app.css"></head><body>
+<header>
+  <form id="form"><h1>The Bins</h1>
+    <div class="ask"><input id="q" type="search" placeholder="Carhartt hoodie" aria-label="What are you looking for?" autocomplete="off" autofocus><button id="go">Dig</button></div>
+    <button type="button" id="save" class="plain">Save search</button></form>
+  <nav id="saved" aria-label="Saved searches"></nav>
+</header>
+<div id="bar" role="status" hidden></div>
+<section class="controls">
+  <div id="sites" role="group" aria-label="Sites to search"></div>
+  <div class="filters">
+    <label>Size <input id="size" size="5" placeholder="Any"></label>
+    <label>Max total $ <input id="max" type="number" min="0" step="1" placeholder="Any"></label>
+    <label>Min price $ <input id="min" type="number" min="0" step="1" placeholder="0"></label>
+    <label class="wide">Skip words <input id="skip" placeholder="stained, replica"></label>
+    <label class="tick"><input id="noKids" type="checkbox" checked> Hide kids' sizes</label>
+    <label class="tick"><input id="exact" type="checkbox" checked> Must match my words</label>
+    <details><summary>Shipping guesses</summary><div class="ship">
+      <p>eBay shows real shipping. The others only show it at checkout, so these amounts get added.</p>
+      <label>Vinted $ <input id="ship-vinted" type="number" step=".01" min="0"></label>
+      <label>Poshmark $ <input id="ship-poshmark" type="number" step=".01" min="0"></label>
+      <label>Depop $ <input id="ship-depop" type="number" step=".01" min="0"></label></div></details>
+  </div>
+</section>
+<main><p id="note" role="status"></p><div id="grid"></div><div id="end"><button id="more" hidden>Dig deeper</button></div><footer id="foot"></footer></main>
+<script type="module" src="app.js"></script></body></html>

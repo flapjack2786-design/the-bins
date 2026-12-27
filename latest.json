@@ -1,0 +1,19 @@
+{
+ "version": "1.1.0",
+ "files": {
+  "app.css": "5a00810e5f75011a4faddaa5196ac869e7dd50794f7917689a9b7dc31a29a17c",
+  "app.html": "888d569333d9029f30164a07732c2c16f4e3de63dbae71fbe823c1bb370d294c",
+  "app.js": "b724284b0c29286ef9a736987e4ce918b45daf5b02e6cff3b314e4de40a24972",
+  "background.js": "e6b0c044667f648cd74673559f378b5b8fc02f550a176e6a3633691a740018fa",
+  "core.js": "3df418eb8dcdb081f40c1b83a6be673cc15862d6c6b3e11e564a4f202f97763e",
+  "fonts/barlow-condensed-latin-600-normal.woff2": "1db1bfc7c7e6edde1d77eadf04a87b4faa074e79a3b3cf8134fa6d1e0553e3a7",
+  "fonts/barlow-condensed-latin-700-normal.woff2": "7b0a1a64379e090390b827e6ec2a31d8829e4cba228c5d779184edb73bad8edf",
+  "fonts/barlow-latin-400-normal.woff2": "ecda3dececea6918d19387ac89daa048fad345cbbb42abdbc8a151a6bdcf5e3a",
+  "fonts/barlow-latin-600-normal.woff2": "87bea23eaaaeb69ed2a687734cdb54e8dd37f9abd02b19501d744a20e154e77a",
+  "icons/128.png": "7b0e18661d2ac149cbe6a7acf3194310bc83ff1b5da7594f4672e99b10588532",
+  "icons/32.png": "666a2bb4f37b97c4ab79c16e14a588580eca2998095da45d592cee9405b455d2",
+  "manifest.json": "9af8c4258e40cce6d25e964bb1ff350d6ace5db6c5fa18b00b41c6d53bd4a7d6",
+  "reader.js": "b3b0ec356e01e4b759ccb42d5fe88a60f6fc862681c83de97637efc38f6fa6e8",
+  "update.js": "ac69a6a4798f7572f2f8d449adbfa3aa046eca27b9aaa4356327a712fcb69f07"
+ }
+}

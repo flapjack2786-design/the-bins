@@ -1,0 +1,8 @@
+{
+  "name": "the-bins",
+  "productName": "The Bins",
+  "version": "2.0.0",
+  "description": "One search across eBay, Vinted, Poshmark and Depop, cheapest total first",
+  "main": "boot.js",
+  "private": true
+}
